@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "kosmosoid.desktop-widgets",
+  "name": "Desktop widgets",
+  "version": "0.1.0",
+  "author": "kosmosoid",
+  "description": "macOS-style widgets on the desktop, under your windows. Drag to place. Uses the same one-file QML widgets as the notification center.",
+  "homepage": "https://github.com/kosmosoid/omarchy-desktop-widgets",
+  "license": "MIT",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}
